@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de YouTube junto al enlace del video -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/youtube_rojo"
+        android:pathData="M3,6.4 C3,5.1 4.1,4 5.4,4 L18.6,4 C19.9,4 21,5.1 21,6.4 L21,17.6 C21,18.9 19.9,20 18.6,20 L5.4,20 C4.1,20 3,18.9 3,17.6 Z" />
+    <path
+        android:fillColor="@color/fondo_blanco"
+        android:pathData="M9.9,8.3 L15.6,12 L9.9,15.7 Z" />
+</vector>

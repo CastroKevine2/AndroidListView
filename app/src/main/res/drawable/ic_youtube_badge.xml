@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logotipo del bloque de reproducción de YouTube (cabecera) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="52dp"
+    android:height="37dp"
+    android:viewportWidth="52"
+    android:viewportHeight="37">
+    <path
+        android:fillColor="@color/youtube_rojo"
+        android:pathData="M6,0 L46,0 C49.3,0 52,2.7 52,6 L52,31 C52,34.3 49.3,37 46,37 L6,37 C2.7,37 0,34.3 0,31 L0,6 C0,2.7 2.7,0 6,0 Z" />
+    <path
+        android:fillColor="@color/fondo_blanco"
+        android:pathData="M20,10 L34,18.5 L20,27 Z" />
+</vector>

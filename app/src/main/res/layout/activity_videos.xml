@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 2: últimos 10 resúmenes semanales en video -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_blanco"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/margen_inferior">
+
+    <include
+        android:id="@+id/cabecera"
+        layout="@layout/cabecera_youtube" />
+
+    <ProgressBar
+        android:id="@+id/progreso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listaVideos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:listSelector="@android:color/transparent"
+        android:overScrollMode="never"
+        android:scrollbars="vertical" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="@dimen/margen_lateral"
+        android:layout_marginEnd="@dimen/margen_lateral"
+        android:background="@color/separador" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/alto_pie"
+        android:gravity="center"
+        android:text="@string/pie_uteq"
+        android:textColor="@color/pie_pagina"
+        android:textSize="@dimen/texto_pie" />
+</LinearLayout>

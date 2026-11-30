@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Contenido de las listas: margen exterior tomado de las capturas de referencia -->
+    <dimen name="margen_lateral">23dp</dimen>
+    <dimen name="margen_texto">6dp</dimen>
+    <dimen name="margen_vertical_item">12dp</dimen>
+
+    <!-- Imagen de las noticias (63% del ancho de pantalla, como en la referencia) -->
+    <dimen name="ancho_imagen">260dp</dimen>
+    <dimen name="alto_imagen">142dp</dimen>
+
+    <!-- Imagen de los videos (60% del ancho de pantalla, como en la referencia) -->
+    <dimen name="ancho_imagen_video">247dp</dimen>
+    <dimen name="alto_imagen_video">140dp</dimen>
+
+    <!-- Cabeceras -->
+    <dimen name="logo_cabecera_ancho">197dp</dimen>
+    <dimen name="escudo_cabecera_ancho">84dp</dimen>
+    <dimen name="icono_fila">20dp</dimen>
+
+    <!-- Pie de página -->
+    <dimen name="alto_pie">44dp</dimen>
+    <dimen name="texto_pie">13sp</dimen>
+    <dimen name="margen_inferior">32dp</dimen>
+
+    <!-- Revistas -->
+    <dimen name="ancho_portada_revista">175dp</dimen>
+    <dimen name="alto_portada_revista">239dp</dimen>
+    <dimen name="separacion_columna_revista">17dp</dimen>
+</resources>

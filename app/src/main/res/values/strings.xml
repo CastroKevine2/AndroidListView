@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidListView</string>
+
+    <!-- Pie de página común a las tres interfaces -->
+    <string name="pie_uteq">UTEQ 2025</string>
+
+    <!-- Textos de las listas -->
+    <string name="publicada_el">Publicada el: %1$s</string>
+    <string name="publicado_el">Publicado el: %1$s</string>
+    <string name="anio_mes">Año: %1$d Mes %2$d</string>
+
+    <!-- Descripciones de imagen (accesibilidad) -->
+    <string name="desc_logo_uteq">Logotipo de la Universidad Técnica Estatal de Quevedo</string>
+    <string name="desc_escudo_uteq">Escudo de la Universidad Técnica Estatal de Quevedo</string>
+    <string name="desc_youtube_uteq">Canal UTEQ Noticias en YouTube</string>
+    <string name="desc_portada">Imagen de portada</string>
+
+    <!-- Menú de acceso a las tres interfaces -->
+    <string name="menu_titulo">Consulta de información institucional</string>
+    <string name="menu_subtitulo">Universidad Técnica Estatal de Quevedo</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_videos">Resúmenes semanales en video</string>
+    <string name="menu_revistas">Revistas mensuales UTEQ</string>
+
+    <!-- Consultas -->
+    <string name="cargando">Cargando…</string>
+</resources>

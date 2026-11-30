@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 1: últimas 10 noticias de la UTEQ -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_blanco"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/margen_inferior">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="@dimen/logo_cabecera_ancho"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="81dp"
+        android:layout_marginBottom="14dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="@string/desc_logo_uteq"
+        android:src="@drawable/uteq_logo_header" />
+
+    <ProgressBar
+        android:id="@+id/progreso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/listaNoticias"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:listSelector="@android:color/transparent"
+        android:overScrollMode="never"
+        android:scrollbars="vertical" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="@dimen/margen_lateral"
+        android:layout_marginEnd="@dimen/margen_lateral"
+        android:background="@color/separador" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/alto_pie"
+        android:gravity="center"
+        android:text="@string/pie_uteq"
+        android:textColor="@color/pie_pagina"
+        android:textSize="@dimen/texto_pie" />
+</LinearLayout>
